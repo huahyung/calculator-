@@ -1,0 +1,16 @@
+D:\курс\пробное\пробное\bin\Debug\пробное.exe.config
+D:\курс\пробное\пробное\bin\Debug\пробное.exe
+D:\курс\пробное\пробное\bin\Debug\пробное.pdb
+D:\курс\пробное\пробное\obj\Debug\пробное.csproj.AssemblyReference.cache
+D:\курс\пробное\пробное\obj\Debug\MainWindow.g.cs
+D:\курс\пробное\пробное\obj\Debug\App.g.cs
+D:\курс\пробное\пробное\obj\Debug\пробное_MarkupCompile.cache
+D:\курс\пробное\пробное\obj\Debug\пробное_MarkupCompile.lref
+D:\курс\пробное\пробное\obj\Debug\MainWindow.baml
+D:\курс\пробное\пробное\obj\Debug\пробное.g.resources
+D:\курс\пробное\пробное\obj\Debug\пробное.Properties.Resources.resources
+D:\курс\пробное\пробное\obj\Debug\пробное.csproj.GenerateResource.cache
+D:\курс\пробное\пробное\obj\Debug\пробное.csproj.CoreCompileInputs.cache
+D:\курс\пробное\пробное\obj\Debug\пробное.exe
+D:\курс\пробное\пробное\obj\Debug\пробное.pdb
+D:\курс\пробное\пробное\obj\Debug\пробное.exe.config
